@@ -1,5 +1,7 @@
 # Setun trit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617217.svg)](https://doi.org/10.5281/zenodo.25617217)
+
 A Christmas gift to humanity, 2026.
 
 Python models of a **trit**, a three-valued digit (-1, 0, +1), made the way the Setun
