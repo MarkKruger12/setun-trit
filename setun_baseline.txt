@@ -1,0 +1,46 @@
+BASELINE: classic two-core Setun cell, pair in a ring (modelled, not measured)
+  Nn=54 Ny=10 Fp=3.0 khz=200.0 Fc=0.25 Sf=0.33 flux=1.2e-07 chi=0.033 Vsum=2.2 R=2.0 width=0.6 rise=0.3 skew=0.0 dV=0.0 mFc=1.0
+
+Nominal cell pair, 20 clock periods
+  +1: holds   worst core level 1.00 of 1.00   supply energy 0.708 uJ per clock
+  +0: holds   worst core level 1.00 of 1.00   supply energy 0.005 uJ per clock
+  -1: holds   worst core level 1.00 of 1.00   supply energy 0.708 uJ per clock
+
+Write any trit over any trit (ideal outside sources), out of 9
+  data 0.5 AT, strobe 1.0 AT: 9/9
+  data 0.2 AT, strobe 1.0 AT: 3/9
+  data 0.3 AT, strobe 1.0 AT: 3/9
+  data 0.4 AT, strobe 1.0 AT: 9/9
+  data 0.75 AT, strobe 1.0 AT: 9/9
+  data 1.5 AT, strobe 1.0 AT: 9/9
+  data 0.5 AT, strobe 0.1 AT: 5/9
+  data 0.5 AT, strobe 0.25 AT: 9/9
+  data 0.5 AT, strobe 0.5 AT: 9/9
+  data 0.5 AT, strobe 2.0 AT: 9/9
+
+Disturb and restore: core P starts part-way set; where does it end up?
+  0.05>0  0.10>0  0.15>0  0.20>0  0.25>0  0.30>0  0.35>0  0.40>0  0.45>0  0.50>+1  0.55>+1  0.60>+1  0.65>+1  0.70>+1  0.75>+1  0.80>+1  0.85>+1  0.90>+1  0.95>+1
+
+One value changed at a time; +1, 0 and -1 must all hold
+  bias + diode drop, V        0.4:x  0.8:ok  1.2:ok  1.6:ok  2.0:ok  2.4:ok  2.8:x  3.2:x
+  diode mismatch, V           -1.2:ok  -0.8:ok  -0.4:ok  0.0:ok  0.4:ok  0.8:x  1.2:x
+  supply ampere-turns         2.0:x  2.5:x  2.75:ok  3.0:ok  3.5:ok  4.0:ok  5.0:ok
+  clock, kHz                  50:x  100:x  150:ok  200:ok  250:ok  300:ok  400:x
+  pulse width, of period      0.3:x  0.4:ok  0.5:ok  0.6:ok  0.7:x  0.8:x
+  pulse edge, us              0.05:ok  0.1:ok  0.3:ok  0.5:ok  0.8:ok  1.2:x
+  phase error, of period      -0.2:x  -0.1:ok  -0.05:ok  0.0:ok  0.05:ok  0.1:ok  0.2:x
+  coercive ampere-turns       0.15:ok  0.2:ok  0.25:ok  0.28:ok  0.3:x  0.35:x
+  core M / core P coercivity  0.6:ok  0.8:ok  1.0:ok  1.2:x  1.4:x
+  load turns                  40:ok  48:ok  54:ok  60:ok  70:x
+  input turns                 6:x  8:x  10:ok  12:ok  15:ok
+  reversible flux             0.01:ok  0.033:ok  0.07:ok  0.1:ok
+  time step halved: 0 of 73 verdicts changed
+
+Figure: setun_cell.png
+
+Bias trade-off (all other values nominal)
+  1.6 V: writes 7/9   restore threshold 0.24   tolerance cases passed 58/73
+  1.8 V: writes 9/9   restore threshold 0.32   tolerance cases passed 57/73
+  2.0 V: writes 9/9   restore threshold 0.40   tolerance cases passed 54/73
+  2.2 V: writes 9/9   restore threshold 0.50   tolerance cases passed 50/73
+  2.4 V: writes 9/9   restore threshold 0.66   tolerance cases passed 47/73

@@ -1,0 +1,12 @@
+{
+  "title": "Setun trit: models of the two-core ferrite-diode balanced-ternary cell",
+  "upload_type": "software",
+  "description": "<p>A Christmas gift to humanity, 2026. Python models of a balanced-ternary digit (-1, 0, +1) made the way the Setun computer (Moscow State University, 1958) made it, with ferrite cores and diodes: a logic model with a serial adder, a time-step circuit model of the two-core cell, a bias sweep and noise tests. Nothing has been built or measured, and the core properties are assumed. The cell itself is the work of N. P. Brusentsov and colleagues. Code and text were written with Claude (Anthropic) at the author's direction.</p>",
+  "creators": [
+    {"name": "Kruger, Mark David Louise", "affiliation": "XTP Technologies"}
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": ["balanced ternary", "Setun", "trit", "ferrite core", "magnetic logic", "threshold logic"]
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it."
+title: "Setun trit: models of the two-core ferrite-diode balanced-ternary cell"
+type: software
+authors:
+  - family-names: Kruger
+    given-names: Mark David Louise
+    affiliation: XTP Technologies
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/MarkKruger12/setun-trit"
