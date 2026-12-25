@@ -55,7 +55,8 @@ The logic model (`setun.py`) adds correctly on all 27 input combinations, and go
 
 The baseline stays at 2.2 V, where stray signals are rejected equally in both
 directions. The harness's rule, the largest worst-case margin, picks a different
-point. Which is better depends on what you need.
+point. Which is better depends on what you need. Full tables are in `bias_sweep_report.txt`;
+at half the time step the two best points give the same margins.
 
 A write or hold margin is the largest fractional error in any one of supply, bias,
 coercivity, turns or write pulse that still works.
