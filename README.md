@@ -1,6 +1,8 @@
 # Setun trit
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617217.svg)](https://doi.org/10.5281/zenodo.25617217)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617216.svg)](https://doi.org/10.5281/zenodo.25617216)
+
+[Русская версия](README.ru.md)
 
 A Christmas gift to humanity, 2026.
 
@@ -50,10 +52,10 @@ The logic model (`setun.py`) adds correctly on all 27 input combinations, and go
 `setun_adapter.py` runs the harness in `bias_sweep.py` on the circuit model, from
 1.0 to 2.6 V in 0.1 V steps.
 
-| Clock | Voltages with 9/9 writes and positive margins | Largest worst-case margin |
+| Clock | Voltages with 9/9 writes and positive margins | Bias with the largest worst-case margin |
 |---|---|---|
-| 100 kHz | 1.0 to 2.1 V | 1.1 V |
-| 200 kHz | 1.7 to 2.6 V | 1.9 V |
+| 100 kHz | 1.0 to 2.1 V | 1.1 V (margin 0.27) |
+| 200 kHz | 1.7 to 2.6 V | 1.9 V (margin 0.14) |
 
 The baseline stays at 2.2 V, where stray signals are rejected equally in both
 directions. The harness's rule, the largest worst-case margin, picks a different

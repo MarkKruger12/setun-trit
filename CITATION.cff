@@ -6,8 +6,8 @@ authors:
   - family-names: Kruger
     given-names: Mark David Louise
     affiliation: XTP Technologies
-version: 1.0.0
-date-released: 2026-12-24
+version: 1.1.0
+date-released: 2026-12-26
 license: MIT
-doi: 10.5281/zenodo.25617217
+doi: 10.5281/zenodo.25617216
 repository-code: "https://github.com/MarkKruger12/setun-trit"

@@ -1,12 +1,12 @@
 {
   "title": "Setun trit: models of the two-core ferrite-diode balanced-ternary cell",
   "upload_type": "software",
-  "description": "<p>A Christmas gift to humanity, 2026. Python models of a balanced-ternary digit (-1, 0, +1) made the way the Setun computer (Moscow State University, 1958) made it, with ferrite cores and diodes: a logic model with a serial adder, a time-step circuit model of the two-core cell, a bias sweep and noise tests. Nothing has been built or measured, and the core properties are assumed. The cell itself is the work of N. P. Brusentsov and colleagues. Code and text were written with Claude (Anthropic) at the author's direction.</p>",
+  "description": "<p>A Christmas gift to humanity, 2026. Python models of a balanced-ternary digit (-1, 0, +1) made the way the Setun computer (Moscow State University, 1958) made it, with ferrite cores and diodes: a logic model with a serial adder, a time-step circuit model of the two-core cell, a bias sweep and noise tests. Nothing has been built or measured, and the core properties are assumed. The cell itself is the work of N. P. Brusentsov and colleagues. Code and text were written with Claude (Anthropic) at the author's direction.</p><p>Рождественский подарок человечеству, 2026 год. Модели на Python для симметричного троичного разряда (-1, 0, +1), выполненного так, как в машине «Сетунь» (МГУ, 1958): на ферритовых сердечниках и диодах. Это логическая модель с последовательным сумматором, пошаговая схемная модель двухсердечниковой ячейки, перебор напряжения смещения и испытания на шум. Ничего не построено и не измерено, свойства сердечника приняты условно. Сама ячейка — работа Н. П. Брусенцова и его коллег. Код и тексты написаны с помощью Claude (Anthropic) по указаниям автора. Полное описание на русском языке — в файле README.ru.md.</p>",
   "creators": [
     {"name": "Kruger, Mark David Louise", "affiliation": "XTP Technologies"}
   ],
   "access_right": "open",
   "license": "mit",
-  "version": "1.0.0",
-  "keywords": ["balanced ternary", "Setun", "trit", "ferrite core", "magnetic logic", "threshold logic"]
+  "version": "1.1.0",
+  "keywords": ["balanced ternary", "Setun", "trit", "ferrite core", "magnetic logic", "threshold logic", "Сетунь", "трит", "троичная логика"]
 }
