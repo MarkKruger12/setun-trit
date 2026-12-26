@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617216.svg)](https://doi.org/10.5281/zenodo.25617216)
 
-[Русская версия](README.ru.md)
+[Русская версия](README.ru.md) | [中文版](README.zh-CN.md)
 
 A Christmas gift to humanity, 2026.
 
